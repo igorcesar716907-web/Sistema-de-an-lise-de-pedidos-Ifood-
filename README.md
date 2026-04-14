@@ -1,2 +1,15 @@
 # Sistema-de-an-lise-de-pedidos-Ifood-
-Um sistema de análise de pedidos dos restaurantes do shopping onde eu trabalho.
+
+Projeto simples em Python para registrar pedidos de restaurantes e armazenar os dados.
+
+## Funcionalidades
+- Adicionar pedidos por restaurante
+- Validação de entrada
+- Listagem de restaurantes
+
+## Tecnologias
+- Python
+
+## Como executar
+```bash
+python main.py
