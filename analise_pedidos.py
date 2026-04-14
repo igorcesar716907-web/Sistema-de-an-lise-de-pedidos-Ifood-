@@ -30,9 +30,14 @@ while True:
 
     for restaurante in restaurantes:
         if restaurante["nome"].lower() == nome_restaurante.lower():#seleciona o restaurante
-            quant_pedidos = int(input("\nAdicione a quantidade de pedidos: "))#adiciona quantidade de pedidos
-            restaurante["pedidos"].append(quant_pedidos)
             encontrado = True
+            try:#para validar numeros inteiros
+                quant_pedidos = int(input("\nAdicione a quantidade de pedidos: "))#adiciona quantidade de pedidos
+                restaurante["pedidos"].append(quant_pedidos)
+                
+            except ValueError:#caso a entrada for caractere diferente
+                print("\n[Erro]Caracteres não reconhecidos! Digite apenas números inteiros para a quantidade de pedidos!")
+                
             break
 
     if not encontrado:#restrição de entrada inválida
@@ -41,18 +46,7 @@ while True:
 
 #saída
 print(restaurantes)
-# quant_pedidos = int(input("Adicione a quantidade de pedidos: "))
 
-# for pedido in restaurantes:
-#     pedido["pedidos"].append(quant_pedidos)
-
-#print(pedido)
-
-
-#while(True):
-
-#print(f"Restaurantes disponíveis para análise: {restaurantes} ")
-#print(f"Digite 0 para selecionar {restaurantes[0]} ou 1 para selecionar {restaurantes[1]}" )
 
 
 
